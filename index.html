@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>bITeSys | Business & Technology Club, IIM Shillong</title>
+
+  <meta name="description" content="bITeSys is the Business and Technology Club of IIM Shillong, bridging management and technology through analytics, product, finance, and innovation." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --light: #f8fafc;
+      --muted: #64748b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--primary);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+      color: #cbd5f5;
+    }
+
+    header span {
+      color: var(--accent);
+    }
+
+    section {
+      padding: 4rem 10%;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .section-desc {
+      max-width: 800px;
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background: #020617;
+      color: #94a3b8;
+      padding: 2rem 10%;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div>
+      <h1>bITeSys</h1>
+      <p>
+        The <span>Business & Technology Club</span> of <strong>IIM Shillong</strong>,
+        enabling future leaders to solve real-world problems at the intersection
+        of management, data, and innovation.
+      </p>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section>
+    <h2 class="section-title">About Us</h2>
+    <p class="section-desc">
+      bITeSys is a student-driven club at IIM Shillong that bridges the gap between
+      business strategy and modern technology. We focus on building analytical
+      thinking, product intuition, and technical fluency among future managers.
+    </p>
+  </section>
+
+  <!-- DOMAINS -->
+  <section>
+    <h2 class="section-title">What We Do</h2>
+    <p class="section-desc">
+      Our initiatives span across multiple domains, ensuring holistic exposure to
+      technology-driven decision making in business.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>📊 Analytics & Data</h3>
+        <p>
+          Business analytics, visualization, SQL, Python, Power BI, and data-driven
+          decision making.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🧠 Product & Strategy</h3>
+        <p>
+          Product management, user-centric thinking, tech strategy, and case-based learning.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>💻 Technology</h3>
+        <p>
+          Foundations of software systems, automation, AI workflows, and emerging tech.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>📈 Tech in Finance</h3>
+        <p>
+          Financial modeling, valuation tools, fintech systems, and market analytics.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © <strong>bITeSys</strong>, Business & Technology Club, IIM Shillong  
+      <br />
+      Built by students • Powered by curiosity 🚀
+    </p>
+  </footer>
+
+</body>
+</html>
